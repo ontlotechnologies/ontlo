@@ -1,6 +1,5 @@
-import React from 'react';
-import { ArrowRight, Globe, Sparkles, Database, ArrowDown } from 'lucide-react';
 import { motion } from 'framer-motion';
+import { ArrowRight } from 'lucide-react';
 import ShinyText from './ShinyText';
 
 
@@ -23,7 +22,7 @@ export default function Hero() {
     <section
       id="home"
       className="relative min-h-screen flex items-center justify-between pt-28 pb-16 bg-cover bg-center bg-no-repeat overflow-hidden"
-      style={{ backgroundImage: 'url(/ontloHero.png)' }}
+      style={{ backgroundImage: 'url(/ontloHero.png)', cursor: 'url(/ontloLogo.png) 16 16, auto' }}
     >
       {/* Mesh Background Grid */}
       <div className="absolute inset-0 bg-grid-pattern opacity-60 pointer-events-none" />
