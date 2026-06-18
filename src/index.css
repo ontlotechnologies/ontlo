@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap');
+
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@layer base {
+  body {
+    @apply bg-dark text-white font-sans antialiased overflow-x-hidden selection:bg-white selection:text-black;
+    background-color: #050505;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1a1a1e;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2a2a30;
+}
+
+/* Glowing effects and mesh backgrounds */
+.bg-grid-pattern {
+  background-size: 50px 50px;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.01) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.01) 1px, transparent 1px);
+}
+
+.bg-radial-glow {
+  background: radial-gradient(circle 800px at 50% -100px, rgba(255, 255, 255, 0.03), transparent);
+}
+
+.glass-card {
+  background: rgba(10, 10, 12, 0.4);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.glass-card-hover {
+  transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+  cursor: pointer;
+}
+
+.glass-card-hover:hover,
+.glass-card-hover:active,
+.glass-card-hover:focus {
+  background: rgba(15, 15, 18, 0.7);
+  border-color: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.7), 0 0 40px 0 rgba(255, 255, 255, 0.02);
+  transform: translateY(-3px);
+}
+
+.glass-nav {
+  background: rgba(5, 5, 5, 0.8);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #ffffff 0%, #a1a1aa 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Custom form elements */
+.custom-input {
+  @apply w-full bg-transparent border-b border-zinc-800 py-3 text-white placeholder-zinc-500 focus:outline-none focus:border-zinc-400 transition-colors duration-300;
+}
+
+.custom-select {
+  @apply w-full bg-transparent border-b border-zinc-800 py-3 text-white placeholder-zinc-500 focus:outline-none focus:border-zinc-400 transition-colors duration-300 appearance-none;
+}
+
+/* Hero sphere gradient lighting simulation */
+.sphere-gradient {
+  background: radial-gradient(circle at 30% 30%, #ffffff 0%, #2a2a2a 40%, #080808 85%, #000000 100%);
+}
+
+.sphere-mesh {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+/* Custom utilities */
+.hide-scrollbar,
+.hide-scrollbar * {
+  -ms-overflow-style: none !important;
+  /* IE and Edge */
+  scrollbar-width: none !important;
+  /* Firefox */
+}
+
+.hide-scrollbar::-webkit-scrollbar,
+.hide-scrollbar *::-webkit-scrollbar {
+  display: none !important;
+  /* Chrome, Safari and Opera */
+}
