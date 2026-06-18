@@ -64,7 +64,7 @@ export default function Navbar() {
               }
             }}
           >
-            <img src="./ontloLogo.png" className="w-24" alt="Ontlo Logo" />
+            <img src="./ontloLogo2.PNG" className="w-24 sm:hidden md:block" alt="Ontlo Logo" />
           </Link>
 
           {/* Desktop Navigation Links */}
