@@ -8,7 +8,7 @@ const dockItems = [
   { name: 'Services', href: '/services', icon: <Box className="w-5 h-5" /> },
   { name: 'Process', href: '/process', icon: <Workflow className="w-5 h-5" /> },
   { name: 'Work', href: '/work', icon: <Briefcase className="w-5 h-5" /> },
-  { name: 'Testimonials', href: '/testimonials', icon: <Users className="w-5 h-5" /> },
+  // { name: 'Testimonials', href: '/testimonials', icon: <Users className="w-5 h-5" /> },
   { name: 'Contact', href: '/#contact', icon: <MessageSquare className="w-5 h-5" />, isContact: true }
 ];
 
